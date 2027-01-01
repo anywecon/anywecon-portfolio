@@ -1,6 +1,6 @@
-**Current:** Next.js 16 upgrade + Playwright E2E (branch `chore/next-16`) — PR open, awaiting owner review
-**Next step:** Owner reviews PR #1 and the Vercel preview, then merges
-**Last session:** 2026-11-18 — Next 16.4.6, ESLint 10 flat config, standalone output, Playwright suite; typecheck/lint/build/E2E/osv/gitleaks green
+**Current:** Dev dependency advisories (branch `chore/deps-cross-spawn`) — PR open, awaiting owner review
+**Next step:** Owner reviews the PR and the Vercel preview, then merges
+**Last session:** 2027-01-01 — cross-spawn 7.1.2 + minimatch/semver patches, lockfile only; typecheck/lint/build/E2E/osv/gitleaks green
 
 ## 2026-11-18 — Next.js 16 upgrade
 
